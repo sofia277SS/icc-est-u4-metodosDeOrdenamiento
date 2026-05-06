@@ -1,4 +1,4 @@
-# Práctica: [Título de la Práctica]
+# Práctica: 01.01 Métodos ordenamiento
 
 ## Datos del Estudiante
 - **Nombre:** Sofia Angelita Pacheco Marcatoma
@@ -7,7 +7,7 @@
 
 ---
 
-## 1. icc-est-u4-metodosOrdenamiento
+## 1. icc-est-u4-metodosDeOrdenamiento
 
 **Fecha:** 05/05/2026
 
